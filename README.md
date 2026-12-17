@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="760" src="./assets/intro.svg" alt="我是一名学生，也是一个热衷于开源的新手程序员。">
+  <img width="760" src="./assets/intro.svg" alt="I'm a student and a new developer who loves open source!"><br>
+  我是一名学生，也是一个热衷于开源的新手程序员！( •̀ᴗ•́ )و
 </p>
 
 <h2 align="center">技术栈</h2>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="78" viewBox="0 0 760 78" role="img" aria-labelledby="intro">
+  <title id="intro">我是一名学生，也是一个热衷于开源的新手程序员。</title>
+  <style>
+    text { fill: #1f303f; font: 600 26px "Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif }
+    .accent { fill: #087f80 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3 }
+      .accent { fill: #58e4df }
+    }
+    #mask, #caret { animation: type 8s steps(23, end) infinite }
+    #caret rect { animation: blink 1s steps(2, jump-none) infinite }
+    @keyframes type {
+      0%, 4% { transform: translateX(-644px) }
+      48%, 100% { transform: translateX(0) }
+    }
+    @keyframes blink { to { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) {
+      #mask, #caret, #caret rect { animation: none }
+    }
+  </style>
+  <clipPath id="line"><rect id="mask" width="644" height="78"/></clipPath>
+  <g transform="translate(58 0)">
+    <text x="0 28 56 84 112 140 168 196 224 252 280 308 336 364 392 420 448 476 504 532 560 588 616" y="49" clip-path="url(#line)">我是一名学生，也是一个热衷于<tspan class="accent">开源</tspan>的新手程序员。</text>
+    <g id="caret"><rect class="accent" x="644" y="23" width="3" height="31" rx="1"/></g>
+  </g>
+</svg>

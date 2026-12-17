@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="760" src="./assets/intro.svg" alt="我是一名学生，也是一个热衷于开源的新手程序员。">
+</p>
+
 <h2 align="center">技术栈</h2>
 
 <p align="center">
@@ -7,7 +11,8 @@
 <h2 align="center">GitHub 贡献</h2>
 
 <p align="center">
-  <a href="https://github.com/MaDai66?tab=overview#year-list-container">
-    <img width="760" src="https://ghchart.rshah.org/269f83/MaDai66" alt="MaDai66 近一年的 GitHub 贡献日历">
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaDai66/MaDai66/output/snake-dark.svg">
+    <img width="760" src="https://raw.githubusercontent.com/MaDai66/MaDai66/output/snake.svg" alt="贪吃蛇沿着我的 GitHub 贡献格子移动">
+  </picture>
 </p>
